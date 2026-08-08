@@ -1,0 +1,7 @@
+timestamp_utc,action,status,details,evidence_id
+2026-08-08T04:04:54Z,reset_demo,ok,Full environment reset for a clean graded run,3715c18390
+2026-08-08T04:05:36Z,init_warehouse,ok,"Warehouse built from 432622 raw events, 121 daily rows",f553e120e0
+2026-08-08T04:05:42Z,take_backup,ok,bkp_20260808T040542_32ce05 | rows=121 | watermark=2026-08-08T23:59:59 | sha256=8478b4482b9d1706,d84698a656
+2026-08-08T04:05:53Z,backfill_gap,ok,watermark=2026-08-08T23:59:59 | gap_events_replayed=0 | gap_days_rebuilt=0 | final_rows=121,78734e5c14
+2026-08-08T04:06:03Z,reconcile,ok,max_abs_diff=0.0 | rows_truth=121 | rows_warehouse=121 | match=True,06d92ec761
+2026-08-08T04:06:15Z,init_warehouse,ok,"Warehouse built from 432622 raw events, 121 daily rows",cf0a291b1c

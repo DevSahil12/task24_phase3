@@ -1,0 +1,11 @@
+{
+  "warehouse_status": "healthy",
+  "last_backup_id": "bkp_20260808T040542_32ce05",
+  "last_backup_watermark": "2026-08-08T23:59:59",
+  "disaster_mode": null,
+  "disaster_started_at": null,
+  "restore_completed_at": null,
+  "backfill_completed_at": null,
+  "outage_mode": false,
+  "outage_started_at": null
+}
